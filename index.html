@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anniversary ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+    
+    <audio id="bgm" src="https://www.dropbox.com/scl/fi/82r6ung4zhnyofy4aasab/Ariana-Grande-Justin-Bieber-Stuck-with-U-Lyric-Video.mp3?rlkey=pseshntm6vqasmi8scj6h3mqr&st=7h17p8jy&dl=1
+seperti inikah?" loop></audio>
+
+    <div id="intro-overlay">
+        <h1 id="text-display"></h1>
+    </div>
+
+    <div id="main-container" class="hidden">
+        
+        <section class="page-section" id="section-envelope">
+            <div class="envelope-wrapper" onclick="bukaSurat()">
+                <div class="envelope-icon">💌</div>
+                <p class="tap-hint">Tap to open</p>
+            </div>
+        </section>
+
+        <section class="page-section" id="section-quotes">
+            <div class="quotes-container">
+                <p class="quote-text" id="typewriter-text"></p>
+                <div class="scroll-arrow">Scroll kebawah untuk kenangan ↓</div>
+            </div>
+        </section>
+
+        <section class="page-section" id="section-book">
+            <div class="book-container">
+                <div class="book" id="myBook">
+                    <div class="page" style="z-index: 5;" onclick="flipPage(this, 0)">
+                        <img src="https://lh3.googleusercontent.com/u/0/d/1Uu8QwsTdkSDL3kV1nQyu-hN46O0Y-PbP">
+                        <div class="label">Buka Kenangan Kita</div>
+                    </div>
+                    <div class="page" style="z-index: 4;" onclick="flipPage(this, 1)">
+                        <img src="https://lh3.googleusercontent.com/u/0/d/1Uu8QwsTdkSDL3kV1nQyu-hN46O0Y-PbP">
+                    </div>
+                    <div class="page" style="z-index: 3;" onclick="flipPage(this, 2)">
+                        <img src="https://lh3.googleusercontent.com/u/0/d/106xN9wfqGr4amHwGXdMyu_odnv-aZ7KS">
+                    </div>
+                    <div class="page" style="z-index: 2;" onclick="flipPage(this, 3)">
+                        <img src="https://lh3.googleusercontent.com/u/0/d/1aGRtG_dIxB9LVduhAYbJ8C7DDw-kH0By">
+                    </div>
+                    <div class="page" style="z-index: 1;" onclick="flipPage(this, 4)">
+                        <img src="https://lh3.googleusercontent.com/u/0/d/12zEQWVFOp8Ltfyf7Glmh589W3CIfXtYK">
+                        <div class="label">Forever & Always ❤️</div>
+                    </div>
+                </div>
+            </div>
+            <p class="instruction-text">Klik fotonya untuk membalik halaman</p>
+            <p class="scroll-arrow">Terakhir untuk kamu... ↓</p>
+        </section>
+
+        <section class="page-section" id="section-final">
+            <div class="big-text-wrapper">
+                <h1 class="giant-text">I</h1>
+                <h1 class="giant-text">LOVE</h1>
+                <h1 class="giant-text">YOU</h1>
+                <h1 class="giant-text pink-glow"></h1>
+            </div>
+            <button class="btn-restart" onclick="location.reload()">Mulai Lagi ❤️</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
